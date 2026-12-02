@@ -16,9 +16,6 @@ Khu vực Nha Trang ở đây là hợp ranh giới 4 phường: Nha Trang, Bắ
 
 Lưu ý: kết quả là tuyến **ngắn nhất**, không phải nhanh nhất hay ít ùn tắc.
 
-Nhánh `demo` là bản thử nghiệm chỉ có kết quả là đường đi ngắn nhất giữa hai điểm đã chọn.
-Các phần nút điều khiển (Play, Pause, Next, Previous, Reset) và bảng thông tin từng bước, vẽ quá trình duyệt lên bản đồ và chưa đối chiếu với giả mã sẽ làm trong bản hoàn chỉnh ở nhánh `main`.
-
 ### Công nghệ
 
 Python, OSMnx, NetworkX, Streamlit, Folium, streamlit-folium. Thuật toán Dijkstra dùng `heapq`.
@@ -30,8 +27,8 @@ Phiên bản đã dùng để phát triển: Python 3.14.4, OSMnx 2.2.0, Network
 Yêu cầu: Python 3 và Git. Chạy các lệnh sau ở thư mục gốc dự án.
 
 ```
-git clone https://github.com/<tên-tài-khoản>/<tên-repo>.git
-cd <tên-repo>
+git clone https://github.com/danhlt04/dijkstra.git
+cd dijkstra
 
 python -m venv .venv
 .venv\Scripts\activate        # Windows
