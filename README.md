@@ -83,7 +83,7 @@ Mở `src/places.py` và thêm vào từ điển `PLACES` theo dạng `"tên": (
 
 ### Dữ liệu
 
-Dữ liệu đường lấy từ OpenStreetMap qua OSMnx, tải ngày `25/22/2026`.
+Dữ liệu đường lấy từ OpenStreetMap qua OSMnx, tải ngày `25/11/2026`.
 
 Quy trình tạo dữ liệu (chỉ cần chạy lại khi muốn cập nhật, chạy từ thư mục gốc):
 
