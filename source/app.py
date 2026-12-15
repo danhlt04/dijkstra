@@ -11,8 +11,9 @@ from streamlit_searchbox import st_searchbox
 
 from src.dijkstra import dijkstra
 
-GRAPH_FILE = "data/nhatrang_final.graphml"
-VIEW = Path("src/sim_view.html").read_text(encoding="utf-8")
+BASE = Path(__file__).parent
+GRAPH_FILE = str(BASE / "data" / "nhatrang_final.graphml")
+VIEW = (BASE / "src" / "sim_view.html").read_text(encoding="utf-8")
 PHOTON_URL = "https://photon.komoot.io/api/"
 MAX_SEARCH_SNAP_M = 1000   # bỏ gợi ý cách nút gần nhất quá xa (đảo, ngoài biển)
 # thứ tự khớp với số loại sự kiện trong sim_view.html
