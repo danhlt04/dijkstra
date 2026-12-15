@@ -9,7 +9,7 @@ WARDS = [
     "Phường Nam Nha Trang, Khánh Hòa, Vietnam",
     "Phường Tây Nha Trang, Khánh Hòa, Vietnam",
 ]
-OUT_FILE = "data/nhatrang_final.graphml"
+OUT_FILE = "data/nhatrang.graphml"
 
 gdfs = []
 for name in WARDS:
