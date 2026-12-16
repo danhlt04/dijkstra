@@ -8,6 +8,8 @@ Khu vực Nha Trang ở đây là hợp ranh giới 4 phường: Nha Trang, Bắ
 
 **Chạy thử trực tuyến:** https://dijkstra-nhatrang.streamlit.app/
 
+(Ứng dụng có thể "ngủ" khi lâu không có người dùng; bấm nút để chạy và chờ một lúc.)
+
 ### Tính năng
 
 - Chọn điểm xuất phát và điểm đích bằng ô tìm kiếm địa điểm (gợi ý từ Photon API) hoặc nhấp trực tiếp lên bản đồ.
