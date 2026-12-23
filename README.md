@@ -58,7 +58,7 @@ Trình duyệt sẽ mở trang ứng dụng (mặc định http://localhost:8501
 
 1. Ở cột trái, gõ tên địa điểm vào ô **Điểm xuất phát** và **Điểm đích**, rồi chọn một gợi ý.
 2. Hoặc chọn "Điểm xuất phát" / "Điểm đích" ở mục nhấp bản đồ, rồi nhấp lên bản đồ để đặt điểm.
-3. Kiểm tra cột phải: nút gần nhất và khoảng cách từ điểm chọn tới nút đó.
+3. Kiểm tra cột trái: nút gần nhất và khoảng cách từ điểm chọn tới nút đó.
 4. Bấm **Tìm đường**. Đường đỏ hiện trên bản đồ, cột phải hiện tổng chiều dài và số nút trên đường đi.
 5. Dùng bộ điều khiển mô phỏng (Reset, Previous, Play, Next, tốc độ) để xem thuật toán chạy từng bước.
 6. Bấm **Xóa lựa chọn** để làm lại.
